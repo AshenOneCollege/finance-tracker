@@ -1,6 +1,6 @@
-# Lloyds finance tracker
+# Finance tracker
 
-A budgeting app for Android, written entirely in Python. You log what comes in and what goes out, and it shows where your money went, whether you're on track for the month, and which categories are eating your budget. It installs like any other app, and nothing leaves the phone.
+A budgeting app for Android, written entirely in Python. It installs like any other app, and nothing leaves the phone.
 
 <p align="center">
   <img src="docs/screenshots/home.png" width="200" alt="Home screen in dark theme">
@@ -97,18 +97,3 @@ python -m pytest
 ```
 
 I also tested the screens by running the app at the Fold 7's cover and inner screen sizes, and by resizing the window while it was open to check the layout switches cleanly.
-
-## What it doesn't do (yet)
-
-I wanted to be clear about the limits, because this is a personal tool and not a banking system:
-
-- **There's no login.** It's built for one person on one phone.
-- **It doesn't connect to a real bank.** Everything is entered by hand or imported from a CSV.
-- **CSV files live in the app's private storage.** Android doesn't let other apps see that folder, so importing and exporting is much more useful on a computer than on the phone for now.
-- **No recurring payments.** Things like a monthly phone bill have to be added each month.
-
-If I kept working on it, I'd add a proper file picker and a share button for CSV files, then recurring transactions, then savings goals.
-
-## About this project
-
-I built this with help from an AI assistant, and I've gone through every file so I can explain how each part works and why it was done that way.
